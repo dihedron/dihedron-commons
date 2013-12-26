@@ -22,20 +22,27 @@ package org.dihedron.commons.concurrent;
 /**
  * @author Andrea Funto'
  */
-public class TestTask extends Task<String> {
+public class TestTask implements Task<String> {
 
+	private int id;
+	
 	private long sleepTime;
 	
-	public TestTask(long sleepTime) {
+	public TestTask(int id, long sleepTime) {
+		this.id = id;
 		this.sleepTime = sleepTime;
 	}
 	
 	/**
-	 * @see org.dihedron.concurrent.Task#execute()
+	 * @see org.dihedron.concurrent.TaskCallable#execute()
 	 */
 	@Override
-	protected String execute() throws Exception {
+	public String execute() throws Exception {
         Thread.sleep(sleepTime);
-        return "task complete after having slept for " + sleepTime + " ms";
+        return "task " + id + " complete after having slept for " + sleepTime + " ms";
+	}
+	
+	public String toString() {
+		return "task " + id + ": sleep for " + sleepTime + " ms";
 	}
 }
