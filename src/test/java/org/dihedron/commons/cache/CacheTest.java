@@ -20,7 +20,6 @@ package org.dihedron.commons.cache;
 
 import java.io.File;
 
-import org.dihedron.commons.cache.handlers.CacheMissHandler;
 import org.dihedron.commons.cache.handlers.FileRetriever;
 import org.dihedron.commons.cache.storage.MemoryStorage;
 import org.junit.Test;
