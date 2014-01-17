@@ -19,73 +19,21 @@
 
 package org.dihedron.commons.visitor;
 
-import org.slf4j.Logger;
-import org.slf4j.LoggerFactory;
 
 /**
  * A class representing an object property, a node in the object graph.
  *  
  * @author Andrea Funto'
  */
-public class Node {
-	/**
-	 * The logger.
-	 */
-	private final static Logger logger = LoggerFactory.getLogger(Node.class);
-
-	/**
-	 * The name of the property.
-	 */
-	private String name;
+public interface Node {
 	
-	/**
-	 * The value of the property.
-	 */
-	private Object value;
-	
-	/**
-	 * Constructor.
-	 */
-	public Node() {
-		this.name = null;
-		this.value = null;
-		logger.trace("uninitialised property");
-	}
-	
-	/**
-	 * Constructor.
-	 * 
-	 * @param name
-	 *   the name of the property.
-	 * @param value
-	 *   the field value. 
-	 */
-	public Node(String name, Object value) {
-		this.name = name;
-		this.value = value;
-		logger.trace("property '{}' has value '{}'", name, value);
-	}
-
 	/**
 	 * Returns the value of the name.
 	 *	
 	 * @return 
 	 *   the name.
 	 */
-	public String getName() {
-		return name;
-	}
-
-	/**
-	 * Sets the new value of the name.
-	 *	
-	 * @param name 
-	 *   the name to set.
-	 */
-	public void setName(String name) {
-		logger.trace("setting name to '{}'", name);
-		this.name = name;
-	}
+	String getName();
 
 	/**
 	 * Returns the value of the property.
@@ -93,9 +41,7 @@ public class Node {
 	 * @return 
 	 *   the property value.
 	 */
-	public Object getValue() {
-		return value;
-	}
+	Object getValue();
 
 	/**
 	 * Sets the new value of the property.
@@ -103,8 +49,5 @@ public class Node {
 	 * @param value 
 	 *   the value to set.
 	 */
-	public void setValue(Object value) {
-		logger.trace("setting value to '{}'", value);
-		this.value = value;
-	}
+	void setValue(Object value);
 }
