@@ -17,8 +17,9 @@
  * along with "Commons". If not, see <http://www.gnu.org/licenses/>.
  */
 
-package org.dihedron.commons.visitor;
+package org.dihedron.commons.visitor.nodes;
 
+import org.dihedron.commons.visitor.Node;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
