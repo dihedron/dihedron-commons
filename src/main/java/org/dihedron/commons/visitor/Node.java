@@ -41,7 +41,7 @@ public interface Node {
 	 * @return 
 	 *   the property value.
 	 */
-	Object getValue();
+	Object getValue() throws VisitorException;
 
 	/**
 	 * Sets the new value of the property.
@@ -49,5 +49,5 @@ public interface Node {
 	 * @param value 
 	 *   the value to set.
 	 */
-	void setValue(Object value);
+	void setValue(Object value) throws VisitorException;
 }
