@@ -40,14 +40,16 @@ public interface Node {
 	 *	
 	 * @return 
 	 *   the property value.
+	 * @throws VisitorException 
 	 */
-	Object getValue();
+	Object getValue() throws VisitorException;
 
 	/**
 	 * Sets the new value of the property.
 	 *	
 	 * @param value 
 	 *   the value to set.
+	 * @throws VisitorException
 	 */
-	void setValue(Object value);
+	void setValue(Object value) throws VisitorException;
 }
