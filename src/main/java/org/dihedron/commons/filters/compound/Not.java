@@ -43,4 +43,12 @@ public class Not<T> extends Filter<T> {
 	public boolean matches(T object) {
 		return !subfilter.matches(object);
 	}
+	
+	/**
+	 * @see org.dihedron.commons.filters.Filter#reset()
+	 */
+	@Override
+	public void reset() {
+		subfilter.reset();
+	}
 }
