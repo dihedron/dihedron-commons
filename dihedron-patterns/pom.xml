@@ -3,45 +3,25 @@
 	
 	<parent>	
 		<groupId>org.dihedron.commons</groupId>
-		<artifactId>commons-parent</artifactId>
-		<version>0.1.3-SNAPSHOT</version>
+		<artifactId>parent</artifactId>
+		<version>0.2.0-SNAPSHOT</version>
 		<relativePath>..</relativePath>
 	</parent>
 	
 	<modelVersion>4.0.0</modelVersion>
 	<artifactId>patterns</artifactId>
 	<packaging>jar</packaging>
-	<name>b. Patterns</name>
+	<name>b. Complex Functionalities &amp; Patterns</name>
 	
-	<description>Common patterns library.</description>
+	<description>b Library of more complex base functionalities (micro-patterns).</description>
 
 	<dependencies>
 		<dependency>
 			<groupId>org.dihedron.commons</groupId>
-			<artifactId>core</artifactId>
+			<artifactId>base</artifactId>
 			<version>${project.version}</version>
 			<scope>compile</scope>
-		</dependency>
-		<dependency>
-			<groupId>org.slf4j</groupId>
-			<artifactId>slf4j-api</artifactId>
-			<scope>compile</scope>
-		</dependency>
-		<dependency>
-			<groupId>org.slf4j</groupId>
-			<artifactId>slf4j-log4j12</artifactId>
-			<scope>test</scope>
-		</dependency>
-		<dependency>
-			<groupId>log4j</groupId>
-			<artifactId>log4j</artifactId>
-			<scope>test</scope>
-		</dependency>
-		<dependency>
-			<groupId>junit</groupId>
-			<artifactId>junit</artifactId>
-			<scope>test</scope>
-		</dependency>			
+		</dependency>		
 	</dependencies>
 	
 </project>
